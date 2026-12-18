@@ -60,6 +60,14 @@
 - 후속(17:55): 같은 리뷰어가 이번에는 "Claude in Chrome wants to create a browser window and read your tabs"에서 다시 멈춤. --readonly 리뷰어가 사용자 브라우저 탭까지 읽으려 함. 오케스트레이터가 거절(Deny)하고 `herchestra send`로 WebFetch/WebSearch만 쓰라고 지시. 읽기 전용 프리셋이 브라우저 MCP 도구는 막지 않는 것으로 보임
 - 후속(17:58): 리뷰어 보고 "link checks skipped: no WebFetch tool". 읽기 전용 리뷰어에게 WebFetch는 없고, 대신 브라우저 MCP로 우회하려 했던 것으로 보임. 문서 리뷰에서 출처 링크를 확인하려면 읽기 전용 상태에서 쓸 웹 읽기 수단이 필요함. 또 보고에는 "claude.json"이라고만 적혀 있었는데, 실제 파일은 `.orchestra/reviews/stage1/`이 아니라 `.orchestra/reports/review-<uuid>/claude.json`에 있었음
 
+### 2026-12-18 18:05 두 번째 report 파일에 첫 번째 보고 본문이 다시 들어감
+- 명령: 작업자 `herchestra report problem DONE "<수정 요약>" --body-file .../problem-10000-body.md` (작업자가 실행)
+- 에이전트/역할/단계: codex / product / large
+- 기대한 동작: `problem-2.md`에 리뷰 반영 결과가 담김
+- 실제 동작: `problem-2.md`의 summary(한 줄 요약)는 새 내용인데, 본문은 첫 보고(problem-1)와 똑같음. 작업 안내문이 처음 정한 body 파일 경로를 그대로 다시 쓰게 해서, 작업자가 이전 본문 파일을 재사용한 것으로 보임
+- 우회 방법: hc 메시지의 한 줄 요약과 커밋 diff로 확인
+- 재현: 한 번
+
 ### 2026-12-18 17:36 같은 --role product인데 codex 프로필이 한 번은 쓰이고 한 번은 "usable 아님"
 - 명령: `herchestra spawn codex problem --role product --tier large --worktree --task-file ...`
 - 에이전트/역할/단계: codex / product / large

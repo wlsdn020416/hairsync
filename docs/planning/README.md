@@ -6,14 +6,14 @@
 
 | # | 단계 | 문서 | 상태 |
 |---|---|---|---|
-| 1 | 문제 정의 및 핵심 가설 수립 | `01-problem-definition.md` | 시작 전 |
-| 2 | 시장 조사 및 경쟁 서비스 분석 | `02-market-competitors.md` | 시작 전 |
-| 3 | 사용자 리서치 (고객·미용사) | `03-user-research.md` | 시작 전 |
+| 1 | 문제 정의 및 핵심 가설 수립 | `01-problem-definition.md` | 검토 중 |
+| 2 | 시장 조사 및 경쟁 서비스 분석 | `02-market-competitors.md` | 검토 중 |
+| 3 | 사용자 리서치 (고객·미용사) | `03-user-research.md` | 검토 중 (2차 자료만, 1차 조사 전) |
 | 4 | 타겟 고객 및 페르소나 정의 | `04-personas.md` | 시작 전 |
 | 5 | 핵심 가치 및 차별화 전략 | `05-value-differentiation.md` | 시작 전 |
 | 6 | 서비스 정책 설계 | `06-policies.md` | 시작 전 |
 | 7 | 사용자 여정 및 UX/UI 설계 | `07-journey-ux.md` | 시작 전 |
-| 8 | AI 모델 및 데이터 확보 전략 | `08-ai-data-strategy.md` | 시작 전 |
+| 8 | AI 모델 및 데이터 확보 전략 | `08-ai-data-strategy.md` | 검토 중 (기술 실현 가능성 확인을 위해 먼저 작성) |
 | 9 | 비즈니스 모델 및 확장성 | `09-business-model.md` | 시작 전 |
 | 10 | MVP 범위 및 성공 지표 | `10-mvp-metrics.md` | 시작 전 |
 | 11 | 최종 PRD | `11-prd.md` | 시작 전 |
