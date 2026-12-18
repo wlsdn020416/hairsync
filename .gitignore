@@ -1,0 +1,20 @@
+# herchestra 실행 상태 (작업 보고, 계약서 등). 이슈 기록만 추적한다.
+# herchestra가 실행 중에 .git/info/exclude에 `.orchestra/`를 추가하므로,
+# 폴더 자체를 먼저 다시 포함(!.orchestra/)한 뒤 내용물을 제외한다.
+!.orchestra/
+.orchestra/*
+!.orchestra/herchestra-issues.md
+
+# Obsidian 개인 작업 공간 상태
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 비밀 정보
+.env
+.env.*
